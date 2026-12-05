@@ -22,3 +22,5 @@ __pycache__/
 
 #dataset
 creditcard.csv
+
+Credit-Card-Fraud-Detection.code-workspace
