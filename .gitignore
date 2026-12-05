@@ -1,0 +1,24 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac system files
+.DS_Store
+
+# Environment variables and secrets
+.env
+
+# Generated model files
+*.pkl
+*.joblib
+
+#dataset
+creditcard.csv
