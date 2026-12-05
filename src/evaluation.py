@@ -6,7 +6,7 @@ import pandas as pd
 import numpy as np
 
 
-def metrics(model, X_test, y_true, threshold):
+def metrics(model, X_test, y_true, threshold=0.5):
     y_prob = model.predict_proba(X_test)[:, 1]
     y_pred = (y_prob >= threshold).astype(int)
     accuracy = accuracy_score(y_true, y_pred)
