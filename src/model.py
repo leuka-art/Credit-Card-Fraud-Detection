@@ -11,7 +11,9 @@ def logistic_regression(max_iter, random_state, class_weight=None):
     return Pipeline(
         [('scaler', StandardScaler()),
          ('classifier', LogisticRegression(
-            max_iter=max_iter, random_state=random_state, class_weight=class_weight
+            max_iter=max_iter,
+            random_state=random_state,
+            class_weight=class_weight
             ))]
         )
 

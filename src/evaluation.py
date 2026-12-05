@@ -1,9 +1,6 @@
-from sklearn.metrics import accuracy_score, f1_score, recall_score, precision_score, roc_auc_score, average_precision_score
-from sklearn.metrics import RocCurveDisplay, PrecisionRecallDisplay, ConfusionMatrixDisplay, precision_recall_curve
-from sklearn.inspection import permutation_importance
 import matplotlib.pyplot as plt
-import pandas as pd
-import numpy as np
+from sklearn.metrics import accuracy_score, f1_score, recall_score, precision_score, roc_auc_score, average_precision_score
+from sklearn.metrics import RocCurveDisplay, PrecisionRecallDisplay, ConfusionMatrixDisplay
 
 
 def metrics(model, X_test, y_true, threshold=0.5):
